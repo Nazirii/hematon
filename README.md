@@ -33,7 +33,7 @@
 
 ## UI Preview
 
-![Hematom CT review workstation before a scan is loaded]<img width="2000" height="1461" alt="A3_penampil" src="https://github.com/user-attachments/assets/9e7acdd2-4849-4ff0-9a93-e8fb92693b3c" />
+<img width="2000" height="1461" alt="A3_penampil" src="https://github.com/user-attachments/assets/9e7acdd2-4849-4ff0-9a93-e8fb92693b3c" />
 
 
 ---
