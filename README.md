@@ -1,4 +1,4 @@
-<!-- <img width="2000" height="1461" alt="A3_penampil" src="https://github.com/user-attachments/assets/77bf587e-d385-4bf9-9fdc-77883f8d374f" /><div align="center"> -->
+<div align="center">
 
 # Hematom
 
@@ -18,6 +18,14 @@
 > **CLINICAL SAFETY NOTICE — NOT A DIAGNOSTIC DEVICE**
 > **ALAT BANTU UKUR & RINGKASAN — BUKAN ALAT DIAGNOSIS. Keputusan tindakan medis sepenuhnya berada pada dokter.**
 > Hematom is an engineering measurement, 3D visualization, and structured referral summary aid. It has **not** undergone prospective clinical validation or medical device regulatory clearance (SaMD / AKD Kemenkes). All clinical decisions (local craniotomy, neurosurgical referral, or conservative management) remain **solely** under the responsibility of the attending physician.
+
+---
+
+## About this project
+
+A team project by **Muhammad Adib Naziri** and [**Hisyam**](https://github.com/hisyamardnsyahx) for the **Hackvidia competition at Arkavidia 11.0**, currently in progress.
+
+Doctors at district hospitals often have to decide quickly whether a patient with a brain bleed needs referral. This app reads a head CT, outlines and measures the bleeding, shows it in 2D and 3D, and prepares a referral report for the doctor to check. It is a measurement aid, not a diagnostic device.
 
 ---
 
