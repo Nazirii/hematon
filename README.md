@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <img width="2000" height="1461" alt="A3_penampil" src="https://github.com/user-attachments/assets/77bf587e-d385-4bf9-9fdc-77883f8d374f" /><div align="center"> -->
 
 # Hematom
 
@@ -33,7 +33,8 @@
 
 ## UI Preview
 
-![Hematom CT review workstation before a scan is loaded](docs/screenshots/workstation.png)
+![Hematom CT review workstation before a scan is loaded]<img width="2000" height="1461" alt="A3_penampil" src="https://github.com/user-attachments/assets/9e7acdd2-4849-4ff0-9a93-e8fb92693b3c" />
+
 
 ---
 
